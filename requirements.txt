@@ -1,0 +1,16 @@
+# Core Data Science and Wrangling Dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+scikit-learn>=1.2.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Reporting & Slide Generation
+reportlab>=4.0.0
+python-pptx>=0.6.21
+pypdf>=3.0.0
+
+# Notebook Environment
+ipykernel>=6.20.0
