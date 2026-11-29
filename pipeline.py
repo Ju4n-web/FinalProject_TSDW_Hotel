@@ -204,22 +204,25 @@ print(f"Interim dataset saved: {interim_path}")
 print(f"Processed dataset saved: {processed_path}. Shape: {df_processed.shape}")
 
 # Fig 3: Strategy comparison on cancellation rate
-plt.figure(figsize=(7, 4))
+plt.figure(figsize=(7.5, 4.2))
 raw_cancel_pct = df_raw["is_canceled"].mean() * 100
 s1_cancel_pct = df_strat1["is_canceled"].mean() * 100
 s2_cancel_pct = df_processed["is_canceled"].mean() * 100
 
-bars = plt.bar(["Raw Data (All)", "Strategy 1 (Retain Duplicates)", "Strategy 2 (Deduplicated Clean)"], 
+labels = ["Raw Data\n(All)", "Strategy 1\n(Retain Duplicates)", "Strategy 2\n(Deduplicated Clean)"]
+bars = plt.bar(labels, 
         [raw_cancel_pct, s1_cancel_pct, s2_cancel_pct],
-        color=["#7f7f7f", "#ff7f0e", "#2ca02c"])
-plt.title("Cancellation Rate Sensitivity Analysis", fontsize=11, fontweight="bold")
-plt.ylabel("Cancellation Rate (%)")
+        color=["#7f7f7f", "#ff7f0e", "#2ca02c"],
+        width=0.55)
+plt.title("Cancellation Rate Sensitivity Analysis", fontsize=12, fontweight="bold", pad=12)
+plt.ylabel("Cancellation Rate (%)", fontsize=10)
+plt.xticks(fontsize=10, fontweight="semibold")
 for b in bars:
     y = b.get_height()
-    plt.text(b.get_x() + b.get_width()/2, y + 0.8, f"{y:.2f}%", ha="center", fontweight="bold")
+    plt.text(b.get_x() + b.get_width()/2, y + 1.0, f"{y:.2f}%", ha="center", fontsize=11, fontweight="bold")
 plt.ylim(0, 45)
 plt.tight_layout()
-plt.savefig(os.path.join(figures_dir, "cancellation_comparison.png"), dpi=200)
+plt.savefig(os.path.join(figures_dir, "cancellation_comparison.png"), dpi=300)
 plt.close()
 
 # 5. Quality Comparison (Before vs After)
