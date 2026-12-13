@@ -1,7 +1,7 @@
 Indicator,Raw_Dataset,Processed_Dataset,Status
-Total Records,119390,87229,Optimized (-32k redundant)
-Duplicate Records,31994,0,100% Resolved
-Missing Entries (Cells),129425,0,100% Imputed / Handled
-Zero-Guest Records,180,0,Filtered Out
-ADR Domain Violations,2,0,Capped & Cleaned
-Cancellation Rate,37.04%,27.52%,Unbiased Metric
+Total Records,119390,87229,Berkurang ~32rb baris duplikat/cacat
+Duplicate Records,31994,0,100% Teratasi
+Missing Entries (Cells),129425,0,100% Ditangani
+Zero-Guest Records,180,0,Dihapus
+ADR Domain Violations,2,0,Dibersihkan & Di-cap
+Cancellation Rate,37.04%,27.52%,Lebih Representatif
