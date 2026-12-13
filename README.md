@@ -95,7 +95,7 @@ python pipeline.py
 
 - **Juan Glori (5052241031):** Pemahaman data & kamus data (Task A), desain perbandingan strategi cleaning & feature engineering (Task C), penyusunan notebook Kaggle & laporan akhir.
 - **Grandys Aldizar Santoso (5052251027):** Asesmen 6 dimensi kualitas & issue log (Task B), implementasi pembersihan outlier & harmonisasi (`src/cleaning.py`), validasi otomatis 7 aturan (`src/validation.py`), dan visualisasi EDA (Task D & E).
-- **Kaggle Notebook:** *(Tambahkan link Kaggle Notebook publik di sini setelah di-upload dan di-Set Public)*
+- **Kaggle Notebook:** [FP TSDW - Hotel Booking Demand (Kaggle)](https://www.kaggle.com/code/juanglori/fp-tsdw)
 
 ---
 
