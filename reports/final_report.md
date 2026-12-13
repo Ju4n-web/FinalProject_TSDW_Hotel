@@ -12,7 +12,7 @@
 
 ---
 
-## 1. Ringkasan Eksekutif
+## 1. Ringkasan 
 Laporan ini mendokumentasikan proses *data wrangling* lengkap pada **Hotel Booking Demand Dataset** (Antonio, de Almeida, & Nunes, 2019) yang berisi 119.390 transaksi reservasi hotel di Portugal (Resort Hotel `H1` dan City Hotel `H2`). Pipeline yang kami bangun mencakup profiling data, asesmen kualitas pada 6 dimensi, perbandingan empiris dua strategi preprocessing, feature engineering, integrasi tabel, validasi otomatis 7 aturan, serta Exploratory Data Analysis (EDA).
 
 Temuan paling penting dari proyek ini menunjukkan bahwa keputusan menghapus 31.994 baris duplikat identik menurunkan angka *cancellation rate* dari **37,04%** (data mentah) menjadi **27,52%** (data bersih). Selisih sekitar 9,5 poin persentase ini membuktikan bahwa tahap *data cleaning* sangat mempengaruhi kesimpulan bisnis.
